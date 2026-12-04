@@ -1,0 +1,13 @@
+/* ========================================================== */
+/* == Juegos agregados ====================================== */
+
+/* == Contenedor de lista de juegos agregados == */
+.main_sec-1 {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  max-width: 982px;
+  width: 100%;
+  min-height: 300px;
+}

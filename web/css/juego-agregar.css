@@ -1,0 +1,13 @@
+/* ========================================================== */
+/* == Agregar juego ========================================= */
+
+/* == Contenedor del formulario Agregar Juegos == */
+.main_sec-1 {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  max-width: 982px;
+  width: 100%;
+  min-height: 300px;
+}
