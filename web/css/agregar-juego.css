@@ -1,0 +1,53 @@
+/* ========================================================== */
+/* == Agregar juego ========================================= */
+
+/* == Contenedor de elementos del Main == */
+.main_sec-1 {
+  display: flex;
+  flex-direction: column;
+  /*justify-content: center;*/
+  /*align-items: center;*/
+  /*gap: 18px;*/
+  /*flex-wrap: wrap;*/
+  max-width: 982px;
+  width: 100%;
+  min-height: 300px;
+  /*background-color:brown;*/
+}
+/* == Parrafo Agregar Juego == */
+.main_sec-1_p-1 {
+  display: block;
+  margin-left: 40px;  
+  font-size: 1.5em;
+  /*color:#99A4B1;*/
+  color:#E4E5E6;
+  /*line-height: 1em;*/
+}
+/* == Contenedor del formulario Agregar Juegos == */
+.main_sec-1_d-1 {
+  display: block;
+  max-width: 400px;
+  width: 100%;
+  margin-left: 40px;
+}
+/* == Label (Tipo 1): labels de inputs == */
+.main_sec-1_d-1_label-t-1 {
+  margin-top: 20px
+}
+.main_sec-1_d-1_label-t-1:first-of-type {
+  margin-top: 30px;
+}
+/* == Input Text (Tipo 1): inputs == */
+.main_sec-1_d-1_input-text-t-1 {
+  margin-top: 6px;
+}
+/* == Parrafo (Tipo 1): mensajes de inputs == */
+.main_sec-1_d-1_p-t-1 {
+  margin-top: 4px;
+}
+/* == Botton (Tipo 1): submit == */
+.main_sec-1_d-1_button-t-1 {
+  max-width: 200px;
+  margin-left: auto;
+  margin-top: 20px;
+}

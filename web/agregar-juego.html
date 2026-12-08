@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<!-- == ## Head ######################################################################################################### == -->
+
+<head>
+  <!-- == ## Metadata ##################################### == -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- == ## Título ####################################### == -->
+
+  <title>Talento Tech - Back-End Java - 26224 - Proyecto Final</title>
+
+  <!-- == ## CSS Externo ################################## == -->
+
+  <link rel="stylesheet" href="css/fuentes.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/genericos-1.css">  
+  <link rel="stylesheet" href="css/agregar-juego.css">
+
+</head>
+
+<!-- == ## Body ######################################################################################################### == -->
+
+<body>
+
+<!-- == #### Contenedor base ############################ == -->
+<div class="contenedor-base">
+
+  <!-- == Contenedor de elementos: header, nav (lateral izquierdo), main y footer == -->
+  <div class="contenedor-base_d-1">
+
+    <!-- == ## Header ####################################### == -->
+    <header>
+
+      <!-- == Contenedor de icono control y logo-texto Talento Tech == -->
+      <div class="header_d-1">
+
+        <!-- == Contenedor de icono control == -->
+        <div class="header_d-1_d-1">
+
+          <!-- == Icono control == -->
+          <img src="recursos/iconos/icono-control_t-1.png" alt="icono-control" class="header_d-1_d-1_img-1">
+
+        </div>
+
+        <!-- == Logo-texto Talento Tech == -->
+        <p class="audiowide-regular header_d-1_p-1">Talento Tech</p>
+
+      </div>
+
+      <!-- == Contenedor de nav (superior izquierdo) e icono avatar == -->
+      <div class="header_d-2">
+
+        <!-- == Icono de avatar == -->
+        <img src="recursos/iconos/icono-avatar_t-1.png" alt="icono-avatar" class="header_img-1">
+
+      </div>
+
+    </header>
+
+    <!-- == #### Contenedor Nav-Main-Footer ################# == -->
+    <div class="contenedor-nav-main-footer">
+
+      <!-- == #### Nav ######################################## == -->
+      <nav class="nav">
+
+        <!-- == Contenedor (Tipo 1) de sección: Pricipal == -->
+        <div class="nav_d-t-1">
+
+          <!-- == Sitio == -->
+          <p class="dm-sans-medium">Principal</p>
+
+        </div>
+
+        <!-- == Contenedor (Tipo 2) de icono y enlace de Inicio == -->
+        <div class="nav_d-t-2">
+
+          <!-- == Contenedor de icono Inicio == -->
+          <div class="nav_d-t-2_d-1">
+
+            <!-- == Icono Inicio == -->
+            <img src="recursos/iconos/icono-inicio_t-1_e-1.png" alt="icono-signo-mas" class="nav_d-t-2_d-1_img-t-1">
+
+          </div>
+
+          <!-- == Enlace Inicio == -->
+          <a href="index.html" class="dm-sans-regular g_enlace-t-1 nav_d-t-2_a-1">Inicio</a>
+
+        </div>
+
+        <!-- == Contenedor (Tipo 1) de sección: Gestión de Juegos == -->
+        <div class="nav_d-t-1">
+
+          <!-- == Gestión de Juegos == -->
+          <p class="dm-sans-medium">Gestión de Juegos</p>
+
+        </div>
+
+        <!-- == Contenedor (Tipo 2) de icono y enlace de Agregar Juego == -->
+        <div class="nav_d-t-2">
+
+          <!-- == Contenedor de icono signo mas == -->
+          <div class="nav_d-t-2_d-1">
+
+            <!-- == Icono signo Mas == -->
+            <img src="recursos/iconos/icono-signo-mas_t-1_e-1.png" alt="icono-signo-mas" class="nav_d-t-2_d-1_img-t-2">
+
+          </div>
+
+          <!-- == Enlace Agregar Juego == -->
+          <a href="agregar-juego.html" class="dm-sans-regular g_enlace-t-1 nav_d-t-2_a-1">Agregar Juego</a>
+
+        </div>
+
+      </nav>
+
+      <!-- == #### Contenedor Main-Footer ##################### == -->
+      <div class="contenedor-main-footer">
+
+        <!-- == #### Main ####################################### == -->
+        <main>
+
+          <!-- == #### Contenedor de elementos de main ############## == -->
+          <section class="main_sec-1">
+
+            <!-- == Parrafo Agregar Juego == -->
+            <p class="main_sec-1_p-1 audiowide-regular dm-sans-medium">Agregar Juego</p>
+
+            <!-- == Contenedor del formulario Agregar Juego == -->
+            <div class="main_sec-1_d-1">
+
+<!-- == Formulario Agregar Juego ================ -->
+
+<form id="form-1" method="post" action="">
+
+  <!-- == Label Nombre == -->
+  <label for="form-1_nombre" class="dm-sans-medium g_label-t-1 g_label-t-1-e-1 main_sec-1_d-1_label-t-1">Nombre</label>
+
+  <!-- == Input-Text Nombre == -->
+  <input type="text" id="form-1-nombre" value="Este es el valor de nombre" class="dm-sans-regular g_input-text-t-1 g_input-text-t-1-e-1 main_sec-1_d-1_input-text-t-1"/>
+
+  <!-- == Párrafo de Mensaje de Input-Text Nombre == -->
+  <p id="form-1_mensaje-nombre" class="dm-sans-regular g_p-mensaje-t-1 g_p-mensaje-t-1-e-1 main_sec-1_d-1_p-t-1">Introduce el nombre del juego.</p>
+
+  <!-- ============================================ -->
+
+  <!-- == Label Precio == -->
+  <label for="form-1_precio" class="dm-sans-medium g_label-t-1 g_label-t-1-e-1 main_sec-1_d-1_label-t-1">Precio</label>
+
+  <!-- == Input-Text Precio == -->
+  <input type="text" id="form-1-precio" value="" class="dm-sans-regular g_input-text-t-1 g_input-text-t-1-e-1 main_sec-1_d-1_input-text-t-1"/>
+
+  <!-- == Párrafo de Mensaje de Input-Text Precio == -->
+  <p id="form-1_mensaje-precio" class="dm-sans-regular g_p-mensaje-t-1 g_p-mensaje-t-1-e-1 main_sec-1_d-1_p-t-1">Introduce el precio del juego.</p>
+
+  <!-- ============================================ -->
+
+  <!-- == Label Descripción == -->
+  <label for="form-1_descripcion" class="dm-sans-medium g_label-t-1 g_label-t-1-e-1 main_sec-1_d-1_label-t-1">Descripción</label>
+
+  <!-- == Input-Text Descripción == -->
+  <input type="text" id="form-1-descripcion" value="" class="dm-sans-regular g_input-text-t-1 g_input-text-t-1-e-1 main_sec-1_d-1_input-text-t-1"/>
+
+  <!-- == Párrafo de Mensaje de Input-Text Descripción == -->
+  <p id="form-1_mensaje-descripcion" class="dm-sans-regular g_p-mensaje-t-1 g_p-mensaje-t-1-e-1 main_sec-1_d-1_p-t-1">Introduce una descripción del juego.</p>
+
+  <!-- ============================================ -->
+
+  <!-- == Label Categoría == -->
+  <label for="form-1_categoria" class="dm-sans-medium g_label-t-1 g_label-t-1-e-1 main_sec-1_d-1_label-t-1">Categoría</label>
+
+  <!-- == Input-Text Categoría == -->
+  <input type="text" id="form-1-categoria" value="" class="dm-sans-regular g_input-text-t-1 g_input-text-t-1-e-1 main_sec-1_d-1_input-text-t-1"/>
+
+  <!-- == Párrafo de Mensaje de Input-Text Categoría == -->
+  <p id="form-1_mensaje-categoria" class="dm-sans-regular g_p-mensaje-t-1 g_p-mensaje-t-1-e-1 main_sec-1_d-1_p-t-1">Introduce la categoría del juego.</p>
+
+  <!-- ============================================ -->
+
+  <!-- == Label Disponibles == -->
+  <label for="form-1_disponibles" class="dm-sans-medium g_label-t-1 g_label-t-1-e-1 main_sec-1_d-1_label-t-1">Disponibles</label>
+
+  <!-- == Input-Text Disponibles == -->
+  <input type="text" id="form-1-disponibles" value="" class="dm-sans-regular g_input-text-t-1 g_input-text-t-1-e-1 main_sec-1_d-1_input-text-t-1"/>
+
+  <!-- == Párrafo de Mensaje de Input-Text Disponibles == -->
+  <p id="form-1_mensaje-disponibles" class="dm-sans-regular g_p-mensaje-t-1 g_p-mensaje-t-1-e-1 main_sec-1_d-1_p-t-1">Introduce la cantidad de unidades disponibles.</p>
+
+  <!-- ============================================ -->
+
+  <!-- == Botón Agregar Juego (submit) == -->
+  <button type="submit" id="form-1-submit" class="dm-sans-bold g_button-t-1 main_sec-1_d-1_button-t-1">Agregar Juego</button>
+
+</form>
+
+<!-- ============================================ -->
+
+            </div>
+
+          </section>
+
+        </main>
+
+        <!-- == #### Footer ##################################### == -->
+        <footer>
+
+          <!-- == Talento Tech == -->
+          <p class="audiowide-regular footer_p-1">Talento Tech</p>
+
+          <!-- == Contenedor de parrafos Proyecto Final, Curso, Comisión, Cuatrimestre y  Año == -->
+          <div class="footer_d-1">
+
+            <!-- == Proyecto Final, Curso y Comisión == -->
+            <p class="dm-sans-regular footer_p-2"><span class="dm-sans-medium">Back-End Java</span> - <span class="dm-sans-medium">26224</span> - <span class="dm-sans-medium-italic">Proyecto Final</span></p>
+
+            <!-- == Cuatrimestre y Año == -->
+            <p class="dm-sans-regular footer_p-2">2do Cuatrimestre - 2026</p>
+
+          </div>
+
+        </footer>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- == ## Scripts ###################################################################################################### == -->
+
+<!-- ==
+<script src="js/global.js"></script>
+== -->
+<script src="js/agregar-juego.js"></script>
+
+<!-- == ################################################################################################################# == -->
+
+</body>
+
+</html>

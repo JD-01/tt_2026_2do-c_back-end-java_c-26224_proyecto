@@ -1,0 +1,71 @@
+/* ========================================================== */
+/* == Genericos 1 =========================================== */
+
+/* ====== */
+input {
+  filter: none;
+  background: inherit;
+}
+/* == Label (Tipo 1) == */
+.g_label-t-1 {
+  display: block;
+  color:#E4E5E6;
+  font-size: 0.875em;
+}
+/* == Input Text (Tipo 1) == */
+.g_input-text-t-1 {
+  display: block;
+  width: 100%;
+  height: 32px;
+  margin-top: 3px;
+  padding: 0 12px;
+  border-radius: 5px;
+  outline: 0;
+  /*background-color: #2D252F;*/
+  /*background-color: #1b191b;*/
+  background-color: rgba(24, 23, 23, 0.7);   /*#2D252F*/  
+  /*background-color: rgba(39, 40, 43, 0.8);*/ /*#27282B*/
+  /*background-color: rgba(45, 37, 47, 0.8);*/ /*#2D252F*/
+  /*font-size: 0.875em;*/
+  font-size: 1em;
+  color: #FFF;
+}
+/* == Input Text (Tipo 1): inputs - Estado 1 == */
+.g_input-text-t-1-e-1 {
+  border: solid 1px #e5dce7;
+}
+/* == Input Text (Tipo 1): inputs - Estado 2 == */
+.g_input-text-t-1-e-2 {
+  border: solid 1px #dda46c; /*#D96D00*/
+}
+/* == Parrafo (Tipo 1): mensajes de inputs == */
+.g_p-mensaje-t-1 {
+  display: block;
+  font-size: 0.875em;
+}
+/* == Parrafo (Tipo 1): mensajes de inputs - Estado 1 == */
+.g_p-mensaje-t-1-e-1 {
+  color:#99A4B1;
+}
+/* == Parrafo (Tipo 1): mensajes de inputs - Estado 2 == */
+.g_p-mensaje-t-1-e-2 {
+  color:#dda46c;
+}
+/* == Botón (Tipo 1) == */
+.g_button-t-1 {
+  display: block;
+  width: 100%;
+  min-height: 36px;
+  border-radius: 5px;  
+  border: none;
+  outline: 0;
+  background-color: #00BFFF;
+  font-size: 1.125em;
+  color: #FFF;
+}
+.g_button-t-1:hover {
+  background-color: #27C9FF;
+}
+.g_button-t-1:active {
+  background-color: #00A2D8;
+}

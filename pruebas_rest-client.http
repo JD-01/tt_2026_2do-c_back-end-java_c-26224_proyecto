@@ -8,6 +8,7 @@ Content-Type: application/json
 {
   "nombre"      : "",
   "precio"      : "",
+  "descripcion" : "",
   "categoria"   : "",
   "disponibles" : ""
 }
